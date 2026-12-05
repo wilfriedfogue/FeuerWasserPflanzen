@@ -1,0 +1,148 @@
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #ff6b6b, #4dabf7, #51cf66);
+}
+
+/* La carte au centre */
+.game {
+    width: 100%;
+    max-width: 520px;
+    padding: 30px 40px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 3px solid #2b2d42;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+    margin-top: 0;
+    color: #1c3faa;
+}
+
+.choices {
+    margin: 20px 0;
+}
+
+
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    background: white;
+    border: 3px solid #2b2d42;
+    border-radius: 12px;
+    transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Une couleur par élément */
+button[data-choice="feuer"] {
+    border-color: #e03131;
+}
+button[data-choice="feuer"]:hover {
+    background: #ffe3e3;
+}
+
+button[data-choice="wasser"] {
+    border-color: #1c7ed6;
+}
+button[data-choice="wasser"]:hover {
+    background: #d0ebff;
+}
+
+button[data-choice="pflanze"] {
+    border-color: #2f9e44;
+}
+button[data-choice="pflanze"]:hover {
+    background: #d3f9d8;
+}
+
+
+.result {
+    margin-top: 10px;
+    min-height: 120px;
+}
+
+
+.score {
+    margin: 20px 0;
+    padding: 15px;
+    font-size: 20px;
+    border: 2px dashed #adb5bd;
+    border-radius: 12px;
+}
+
+.score h3 {
+    margin-top: 0;
+}
+
+.score p {
+    margin: 5px 0;
+}
+
+
+#newGame {
+    color: white;
+    background: #2b2d42;
+}
+
+#newGame:hover {
+    background: #444a6d;
+}
+
+
+#winner.win {
+    color: #2f9e44;
+}
+
+#winner.lose {
+    color: #e03131;
+}
+
+#winner.draw {
+    color: #f08c00;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+#winner.win,
+#winner.lose,
+#winner.draw {
+    animation: pop 0.4s ease-out;
+}

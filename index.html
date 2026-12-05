@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feuer Wasser Pflanze</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <main class="game">
+
+        <h1>Pokemon Battle</h1>
+
+        <h2>wähle ein Pokemon</h2>
+
+        <div class="choices">
+            <button data-choice="feuer">🔥 Feuer</button>
+            <button data-choice="wasser">💧 Wasser</button>
+            <button data-choice="pflanze">🌿 Pflanze</button>
+        </div>
+
+        <div class="result">
+            <p id="playerchoice"></p>
+            <p id="computerchoice"></p>
+            <h2 id="winner"></h2>
+        </div>
+
+        <div class="score">
+            <h3 id="gameState">Spielstand</h3>
+            <p>Spieler: <span id="playerScore">0</span></p>
+            <p>Computer: <span id="computerScore">0</span></p>
+        </div>
+
+        <button id="newGame">Neues Spiel</button>
+
+    </main>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
